@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+outputs/
+
+# Raw/large data — see data/README.md, fetch or regenerate locally
+data/raw/
+data/processed/imd_temperature_csv/
+
+# OS junk
+.DS_Store
+
